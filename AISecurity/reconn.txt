@@ -24,3 +24,14 @@ Learning Objectives:
 ==============================
 Modern AI applications are not monolithic, meaning they consist of multiple interconnected layers, each 
 presenting distinct enumeration opportunities. 
+
+User/Application Layer: Web UI, Mobile App, CLI, and API Clients 
+API/Gateway Proxy: nginx, API Keys, Rate Limiting, and Load Balancing | Headers reveal backend info
+Orchestration Layer: LangChain, LangGraph, CrewAI/AutoGen, Custom Orchestration 
+RAG Pipeline: Embeddings (text-embedding-ada-002), Vector DB (ChromaDB, Pinecone, Milvus), Chunking (size, overlap, strategy), Similarity Threshold 
+Agent Tools: MCP Servers (JSON-RPC), Tool Schemas (tool decorators), Function Calling, Permission Boundaries
+External Integrations: A2A Protocol (Agent-to-Agent), External APIs, Database Connectors, File System Access
+Inference Server: Ollama (local), VLLM (production), TGI (Hugging Face)
+Underlying Model: Llama 3.x, Mistral 7B, Phi-3, Qwen 2.5, GPT-4, Claude, and Gemini 
+Enumeration Targets: HTTP Headers, API Endpoints, Tool Schemas, Model Behavior, Error Messages 
+
