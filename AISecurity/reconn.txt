@@ -34,4 +34,15 @@ External Integrations: A2A Protocol (Agent-to-Agent), External APIs, Database Co
 Inference Server: Ollama (local), VLLM (production), TGI (Hugging Face)
 Underlying Model: Llama 3.x, Mistral 7B, Phi-3, Qwen 2.5, GPT-4, Claude, and Gemini 
 Enumeration Targets: HTTP Headers, API Endpoints, Tool Schemas, Model Behavior, Error Messages 
+                               AI System Component Stack
+At the top, users interact through web interfaces, mobile applications, or APIs. These requests pass through 
+an API_Gateway that handles 
+- authentication, 
+- rate limiting, and 
+- request routing.
+HTTP headers at this layer often reveal backend information such as
+- proxy software,
+- caching strategies, and 
+- upstream server identities. 
 
+The Orchestration Layer coordinates 
