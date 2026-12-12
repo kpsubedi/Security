@@ -24,7 +24,7 @@ Learning Objectives:
 ==============================
 Modern AI applications are not monolithic, meaning they consist of multiple interconnected layers, each 
 presenting distinct enumeration opportunities. 
-
+================AI STACK=================================
 User/Application Layer: Web UI, Mobile App, CLI, and API Clients 
 API/Gateway Proxy: nginx, API Keys, Rate Limiting, and Load Balancing | Headers reveal backend info
 Orchestration Layer: LangChain, LangGraph, CrewAI/AutoGen, Custom Orchestration 
@@ -35,6 +35,7 @@ Inference Server: Ollama (local), VLLM (production), TGI (Hugging Face)
 Underlying Model: Llama 3.x, Mistral 7B, Phi-3, Qwen 2.5, GPT-4, Claude, and Gemini 
 Enumeration Targets: HTTP Headers, API Endpoints, Tool Schemas, Model Behavior, Error Messages 
                                AI System Component Stack
+=====================================================================================
 At the top, users interact through web interfaces, mobile applications, or APIs. These requests pass through 
 an API_Gateway that handles 
 - authentication, 
@@ -45,4 +46,37 @@ HTTP headers at this layer often reveal backend information such as
 - caching strategies, and 
 - upstream server identities. 
 
-The Orchestration Layer coordinates 
+The Orchestration Layer coordinates how requests flow through the system. Frameworks like 
+- LangChain,
+- LangGraph, 
+- CrewAI, and 
+- AutoGen 
+manage prompt construction, context windows, and multi-step reasoning. 
+Each framework has characteristic behaviors and error messages that can be fingerprinted through interaction. 
+In practice, these frameworks often embed the components shown in the AI System Component Stack. RAG logic, 
+tool definitions, and inference client calls are typically integrated within the orchestration code rather 
+than existing as separate services. 
+
+The middle tier contains three critical functional components. 
+- The Retrieval-Augmented Generation (RAG) pipeline fetches relevant context from vector databases before 
+sending prompts to the model. While often implemented within orchestration frameworks, RAG functionality 
+has distinct enumerable parameters. 
+- The Agent Tools layer exposes capabilities through protocols like Model Context Protocol (MCP) and includes 
+permission boundaries that can be tested. 
+- External Integrations connect the AI to databases, file systems, and other agents via protocols like Google's
+Agent-to-Agent (A2A). 
+
+The Inference Server hosts the actual model and handles 
+- tokenization,
+- generation, and 
+- response formatting. 
+Common servers include Ollama for local deployment, vLLM for production workloads, and Text Generation Inference (TGI) from HuggingFace.
+Each has detectable API patterns and behavioral signatures. 
+
+Finally, the Underlying Model represents the trained neural network that generates responses. While model 
+weights themselves are typically inaccessible, model identity can be inferred through behavioral probing:
+- knowledge cutoff dates,
+- training data artifacts, 
+- capability boundaries, and 
+- response patterns. 
+
