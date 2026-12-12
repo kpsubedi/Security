@@ -1,0 +1,7 @@
+- passive fingerprinting of models and frameworks
+- active enumeration of agent capabilities and RAG pipelines 
+
+The target: network-level access to a segment hosting several AI-facing services 
+Objective: map out AI's technology stack: identify the models in use, understand how their RAG pipelines
+retrieve data, enumerate agent capabilities, and assess what detection mechanisms are in place.
+
