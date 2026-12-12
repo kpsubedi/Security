@@ -80,3 +80,7 @@ weights themselves are typically inaccessible, model identity can be inferred th
 - capability boundaries, and 
 - response patterns. 
 
+While we introduced MCP and A2A as components in the architecture stack, their reconnaissance implications 
+warrant a closer look because, unlike the other layers, these protocols are designed to be self-describing. 
+They advertise their own capabilities, which makes them particularly valuable enumeration targets. 
+
