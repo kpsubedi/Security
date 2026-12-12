@@ -11,3 +11,16 @@ Engagement covers four systems running across the target network:
 - Two knowledge base endpoints backed by RAG pipelines 
 - A SIEM server collecting AI interaction logs
 
+Focus: AI System Attack Surfaces, Passive and Active Reconnaissance, Detection and Evasion Analysis
+
+2.1. AI System Attack Surfaces
+==============================
+Learning Objectives:
+- Understand the component layers of AI-integrated applications
+- Distinguish between passive and active reconnaissance methods
+- Identify enumerable properties at each layer of the AI stack
+
+2.1.1. AI System Architecture 
+==============================
+Modern AI applications are not monolithic, meaning they consist of multiple interconnected layers, each 
+presenting distinct enumeration opportunities. 
